@@ -1,2 +1,2 @@
-# GitHub asks Jesper for a review when a pull request is opened or marked ready for review.
-* @yepzdk
+# GitHub asks Jesper for a review on pull requests that change a spec.
+/specs/ @yepzdk
